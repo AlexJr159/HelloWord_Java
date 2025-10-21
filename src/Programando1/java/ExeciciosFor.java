@@ -1,0 +1,24 @@
+package Programando1.java;
+
+import java.util.Scanner;
+
+public class ExeciciosFor {
+
+    //calcular a media de tres alunos
+    public static void main(String[] args){
+
+        double nota1, nota2, media;
+        Scanner input = new Scanner(System.in);
+
+        // mesma estrutura so que sera repetidas x vezes mais facil de pegar dados de varios alunos
+        for (int na=1;na<=2;na++) {
+            System.out.println("Aluno " + na);
+            System.out.println("Digite a nota 1: ");
+            nota1 = input.nextDouble();
+            System.out.println("Digite a nota 2: ");
+            nota2 = input.nextDouble();
+            media = (nota1 + nota2) / 2;
+            System.out.println("Média: " + media);
+        }
+    }
+}
